@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+dist-ssr/
+
+# Local environment & logs
+.env
+.env.*
+!.env.example
+*.local
+npm-debug.log*
+
+# OS & Vercel CLI artifacts
+.DS_Store
+Thumbs.db
+.vercel

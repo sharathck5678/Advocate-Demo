@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# Replace domain with your production URL before deployment
-Sitemap: https://www.example-advocate-practice.com/sitemap.xml
